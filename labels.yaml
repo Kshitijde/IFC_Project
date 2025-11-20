@@ -1,0 +1,12 @@
+modules:
+  mainApp:
+    secrecy: ["user"]
+    integrity: ["trusted"]
+
+  analytics:
+    secrecy: ["user","payment"]
+    integrity: ["third-party"]
+
+  payment:
+    secrecy: ["user", "payment"]
+    integrity: ["trusted"]
